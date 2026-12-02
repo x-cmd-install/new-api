@@ -1,0 +1,183 @@
+about:
+  description: "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting."
+  license: AGPL-3.0
+  homepage: https://www.newapi.ai
+  head: 5911c8c
+  archived: false
+  latestVersion: "v1.0.0-rc.52"
+  latestRelease: "v1.0.0-rc.52"
+  latestPrerelease: "v1.0.0-alpha.1"
+  collectedAt: 2026-12-02T22:12:14Z
+timeline:
+  created: 2023-11-10
+  lastCommit: 2026-12-02
+  lastVersion: 2026-11-27
+  lastRelease: 2026-11-27
+  lastPrerelease: 2026-04-28
+popularity:
+  star: 52919
+  watcher: 165
+  fork: 12973
+  release: 539
+  contributor: 350
+  pullRequest: 3757
+  issue: 4065
+language:
+  Go: 11656374
+  TypeScript: 2566038
+  JavaScript: 507040
+  CSS: 61517
+  Makefile: 3122
+  Dockerfile: 1605
+  HTML: 1254
+  Shell: 1248
+  Lua: 1246
+totalBytes: 14799444
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 5
+    mergedPR: 63
+    openPR: 110
+    closedIssue: 69
+    openIssue: 74
+    commit: 82
+  last60d:
+    since: 2026-10-03
+    release: 11
+    mergedPR: 161
+    openPR: 184
+    closedIssue: 224
+    openIssue: 175
+    commit: 274
+  last90d:
+    since: 2026-09-03
+    release: 22
+    mergedPR: 222
+    openPR: 251
+    closedIssue: 385
+    openIssue: 242
+    commit: 450
+  last180d:
+    since: 2026-06-05
+    release: 43
+    mergedPR: 449
+    openPR: 539
+    closedIssue: 1017
+    openIssue: 479
+    commit: 860
+  last360d:
+    since: 2025-12-07
+    release: 100
+    mergedPR: 860
+    openPR: 721
+    closedIssue: 1936
+    openIssue: 775
+    commit: 1646
+  last720d:
+    since: 2024-12-12
+    release: 100
+    mergedPR: 1417
+    openPR: 721
+    closedIssue: 2821
+    openIssue: 803
+    commit: 4931
+total:
+  release: 539
+  mergedPR: 1550
+  openPR: 721
+  closedIssue: 3260
+  openIssue: 805
+  commit: 6754
+---
+path: /home/runner/.x-repo/github.com/QuantumNous/new-api
+collectedAt: 2026-12-02T22:12:27Z
+loc:
+  Go:
+    code: 276815
+    comments: 14782
+    blanks: 25912
+    files: 1154
+  Tsx:
+    code: 201805
+    comments: 20372
+    blanks: 13358
+    files: 983
+  Json:
+    code: 77595
+    comments: 0
+    blanks: 5
+    files: 43
+  TypeScript:
+    code: 64165
+    comments: 15232
+    blanks: 6358
+    files: 527
+  JavaScript:
+    code: 10937
+    comments: 810
+    blanks: 497
+    files: 24
+  Css:
+    code: 1475
+    comments: 242
+    blanks: 163
+    files: 4
+  Yaml:
+    code: 384
+    comments: 104
+    blanks: 29
+    files: 6
+  Sh:
+    code: 66
+    comments: 2
+    blanks: 14
+    files: 2
+  Makefile:
+    code: 65
+    comments: 1
+    blanks: 11
+    files: 1
+  Svg:
+    code: 44
+    comments: 0
+    blanks: 0
+    files: 9
+  Dockerfile:
+    code: 32
+    comments: 3
+    blanks: 9
+    files: 1
+  Lua:
+    code: 25
+    comments: 12
+    blanks: 7
+    files: 1
+  Sql:
+    code: 23
+    comments: 0
+    blanks: 0
+    files: 2
+  Html:
+    code: 20
+    comments: 6
+    blanks: 3
+    files: 1
+  Toml:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6209
+    blanks: 1825
+    files: 27
+total:
+  code: 633816
+  comments: 57795
+  blanks: 48214
+  files: 2786
+---
+
+---
