@@ -14,11 +14,11 @@ x install new-api
 
 ## Code insight
 
-Total: **633,455** lines of code across **2731** files in the top 5 languages.
+Total: **633,551** lines of code across **2731** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 276,815 | 14,782 | 25,912 | 1154 |
+| Go | 276,911 | 14,793 | 25,917 | 1154 |
 | Tsx | 201,805 | 20,372 | 13,358 | 983 |
 | Json | 77,595 | 0 | 5 | 43 |
 | TypeScript | 64,165 | 15,232 | 6,358 | 527 |
@@ -33,27 +33,27 @@ Total: **633,455** lines of code across **2731** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0-rc.52` (2026-11-27)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 52,919 · **Forks**: 12,973 · **Open issues**: 4,065 · **Contributors**: 350
+- **Stars**: 52,974 · **Forks**: 12,983 · **Open issues**: 4,071 · **Contributors**: 350
 
 ## Totals (cumulative)
 
-- **Releases**: 539 · **Merged PRs**: 1550 · **Open PRs**: 721 · **Closed issues**: 3260 · **Open issues**: 805 · **Commits**: 6754
+- **Releases**: 539 · **Merged PRs**: 1551 · **Open PRs**: 581 · **Closed issues**: 3413 · **Open issues**: 658 · **Commits**: 6755
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 5 | 63 | 110 | 69 | 74 | 82 |
-| last60d | 2026-10-03 | 11 | 161 | 184 | 224 | 175 | 274 |
-| 90d | 2026-09-03 | 22 | 222 | 251 | 385 | 242 | 450 |
-| last180d | 2026-06-05 | 43 | 449 | 539 | 1017 | 479 | 860 |
-| 360d | 2025-12-07 | 100 | 860 | 721 | 1936 | 775 | 1646 |
-| last720d | 2024-12-12 | 100 | 1417 | 721 | 2821 | 803 | 4931 |
+| 30d | 2026-11-04 | 5 | 55 | 106 | 63 | 66 | 83 |
+| last60d | 2026-10-05 | 11 | 162 | 178 | 234 | 163 | 275 |
+| 90d | 2026-09-05 | 20 | 220 | 237 | 392 | 225 | 451 |
+| last180d | 2026-06-07 | 43 | 447 | 456 | 1077 | 416 | 861 |
+| 360d | 2025-12-09 | 100 | 855 | 581 | 2074 | 637 | 1647 |
+| last720d | 2024-12-14 | 100 | 1414 | 581 | 2972 | 656 | 4904 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for new-api lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:12:51Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:13:34Z._
