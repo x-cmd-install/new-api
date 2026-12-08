@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 180,
       "digest": "sha256:4608aa9b567689ef1898f05113570b90c420ad4ee97ee719d6d7257db8d0c9ee",
-      "download_count": 967,
+      "download_count": 1222,
       "created_at": "2026-11-27T17:37:26Z",
       "updated_at": "2026-11-27T17:37:26Z",
       "browser_download_url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/checksums-linux.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 93,
       "digest": "sha256:f4d730fdf0aaefa8ad6011b99a26dd7eaa1768530790844f156cb12dce4a81f9",
-      "download_count": 218,
+      "download_count": 276,
       "created_at": "2026-11-27T17:36:25Z",
       "updated_at": "2026-11-27T17:36:25Z",
       "browser_download_url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/checksums-macos.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:1477a02ccf59ac287a9a30ee73e32c5f4ae0a566dc3f017570b413a951349eae",
-      "download_count": 823,
+      "download_count": 1052,
       "created_at": "2026-11-27T17:39:08Z",
       "updated_at": "2026-11-27T17:39:08Z",
       "browser_download_url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/checksums-windows.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 138936585,
       "digest": "sha256:8f7627948a7cc6d4aa471d1020ca811f85d435c657561e468b96c5ae702a06fd",
-      "download_count": 660,
+      "download_count": 765,
       "created_at": "2026-11-27T17:37:26Z",
       "updated_at": "2026-11-27T17:37:31Z",
       "browser_download_url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-arm64-v1.0.0-rc.52"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 169183570,
       "digest": "sha256:716385df34c9f72bec23ef6c50ed15de16f953f3a0eb515e1543684ffd94d285",
-      "download_count": 1058,
+      "download_count": 1318,
       "created_at": "2026-11-27T17:36:25Z",
       "updated_at": "2026-11-27T17:36:34Z",
       "browser_download_url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-macos-v1.0.0-rc.52"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 143733001,
       "digest": "sha256:3a9304ab86dae125fe2d55671b688464bd1fdd29dac4af295321f3ec6b687f9e",
-      "download_count": 3200,
+      "download_count": 3855,
       "created_at": "2026-11-27T17:37:26Z",
       "updated_at": "2026-11-27T17:37:31Z",
       "browser_download_url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-v1.0.0-rc.52"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 145709568,
       "digest": "sha256:9971be7b60c1bdbc829106be0a33a1da2096b8bceb21489841c4fc8b07724559",
-      "download_count": 6062,
+      "download_count": 7249,
       "created_at": "2026-11-27T17:39:08Z",
       "updated_at": "2026-11-27T17:39:13Z",
       "browser_download_url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-v1.0.0-rc.52.exe"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 54139,
       "digest": "sha256:7c653bfa672402ad1600d233ed3236f10f5e63cffdf954b65ab88dbc4c30d408",
-      "download_count": 59,
+      "download_count": 79,
       "created_at": "2026-11-27T17:37:26Z",
       "updated_at": "2026-11-27T17:37:27Z",
       "browser_download_url": "https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/THIRD-PARTY-LICENSES.md"
