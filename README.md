@@ -38,22 +38,22 @@ Total: **637,690** lines of code across **2745** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 53,559 · **Forks**: 13,152 · **Open issues**: 4,110 · **Contributors**: 352
+- **Stars**: 53,616 · **Forks**: 13,163 · **Open issues**: 4,112 · **Contributors**: 353
 
 ## Totals (cumulative)
 
-- **Releases**: 539 · **Merged PRs**: 1574 · **Open PRs**: 594 · **Closed issues**: 3448 · **Open issues**: 662 · **Commits**: 6786
+- **Releases**: 539 · **Merged PRs**: 1574 · **Open PRs**: 597 · **Closed issues**: 3449 · **Open issues**: 663 · **Commits**: 6786
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 45 | 100 | 52 | 70 | 73 |
-| last60d | 2026-10-16 | 8 | 146 | 179 | 189 | 156 | 194 |
-| 90d | 2026-09-16 | 15 | 222 | 238 | 340 | 225 | 351 |
-| last180d | 2026-06-18 | 42 | 441 | 448 | 1008 | 412 | 803 |
-| 360d | 2025-12-20 | 100 | 858 | 594 | 2069 | 643 | 1627 |
-| last720d | 2024-12-25 | 100 | 1420 | 594 | 2989 | 660 | 4858 |
+| 30d | 2026-11-16 | 1 | 43 | 96 | 52 | 69 | 73 |
+| last60d | 2026-10-17 | 8 | 143 | 181 | 185 | 154 | 194 |
+| 90d | 2026-09-17 | 15 | 219 | 236 | 332 | 225 | 351 |
+| last180d | 2026-06-19 | 41 | 440 | 451 | 1005 | 412 | 803 |
+| 360d | 2025-12-21 | 100 | 856 | 597 | 2066 | 644 | 1627 |
+| last720d | 2024-12-26 | 100 | 1420 | 597 | 2989 | 661 | 4847 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for new-api lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:51:38Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:12:35Z._
