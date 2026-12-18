@@ -14,15 +14,15 @@ x install new-api
 
 ## 代码洞察
 
-合计: **637,690** 行代码（覆盖前 5 种语言、共 **2745** 个文件）。
+合计: **639,500** 行代码（覆盖前 5 种语言、共 **2745** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 279,465 | 14,944 | 26,047 | 1162 |
+| Go | 281,249 | 15,010 | 26,160 | 1162 |
 | Tsx | 202,980 | 20,463 | 13,458 | 986 |
-| Json | 77,541 | 0 | 5 | 43 |
-| TypeScript | 64,607 | 15,300 | 6,406 | 530 |
-| JavaScript | 10,956 | 811 | 497 | 24 |
+| Json | 77,542 | 0 | 5 | 43 |
+| TypeScript | 64,617 | 15,303 | 6,406 | 530 |
+| JavaScript | 10,971 | 813 | 498 | 24 |
 
 ## 源代码
 
@@ -32,41 +32,41 @@ x install new-api
 
 ## 发布
 
-- **最新版本**: `v1.0.0-rc.52` (2026-11-27)
-- **最近提交**: 2026-12-14
+- **最新版本**: `v1.0.0-rc.53` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 53,666 · **Fork**: 13,174 · **开放 issue**: 4,114 · **贡献者**: 353
+- **Star**: 53,700 · **Fork**: 13,181 · **开放 issue**: 4,116 · **贡献者**: 354
 
 ## 累计统计
 
-- **发布数**: 539 · **已合并 PR**: 1574 · **开放 PR**: 601 · **已关闭 issue**: 3449 · **开放 issue**: 665 · **提交数**: 6786
+- **发布数**: 540 · **已合并 PR**: 1576 · **开放 PR**: 602 · **已关闭 issue**: 3453 · **开放 issue**: 663 · **提交数**: 6790
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 42 | 93 | 50 | 66 | 73 |
-| last60d | 2026-10-18 | 7 | 141 | 184 | 179 | 153 | 194 |
-| 90d | 2026-09-18 | 15 | 212 | 239 | 329 | 226 | 351 |
-| last180d | 2026-06-20 | 40 | 435 | 453 | 999 | 414 | 803 |
-| 360d | 2025-12-22 | 100 | 855 | 601 | 2062 | 645 | 1627 |
-| last720d | 2024-12-27 | 100 | 1420 | 601 | 2987 | 663 | 4842 |
+| 30d | 2026-11-18 | 2 | 40 | 88 | 49 | 63 | 77 |
+| last60d | 2026-10-19 | 8 | 141 | 182 | 175 | 145 | 198 |
+| 90d | 2026-09-19 | 15 | 212 | 237 | 325 | 223 | 355 |
+| last180d | 2026-06-21 | 40 | 435 | 452 | 1001 | 409 | 807 |
+| 360d | 2025-12-23 | 100 | 857 | 602 | 2058 | 643 | 1631 |
+| last720d | 2024-12-28 | 100 | 1419 | 602 | 2989 | 661 | 4840 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums-linux.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/checksums-linux.txt) | 180 B | `other` |
-| [checksums-macos.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/checksums-macos.txt) | 93 B | `native/darwin/x64` |
-| [checksums-windows.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/checksums-windows.txt) | 91 B | `native/win/x64` |
-| [new-api-arm64-v1.0.0-rc.52](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-arm64-v1.0.0-rc.52) | 132.5 MiB | `other` |
-| [new-api-macos-v1.0.0-rc.52](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-macos-v1.0.0-rc.52) | 161.3 MiB | `native/darwin/x64` |
-| [new-api-v1.0.0-rc.52](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-v1.0.0-rc.52) | 137.1 MiB | `other` |
-| [new-api-v1.0.0-rc.52.exe](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/new-api-v1.0.0-rc.52.exe) | 139.0 MiB | `other` |
-| [THIRD-PARTY-LICENSES.md](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.52/THIRD-PARTY-LICENSES.md) | 52.9 KiB | `other` |
+| [checksums-linux.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/checksums-linux.txt) | 180 B | `other` |
+| [checksums-macos.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/checksums-macos.txt) | 93 B | `native/darwin/x64` |
+| [checksums-windows.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/checksums-windows.txt) | 91 B | `native/win/x64` |
+| [new-api-arm64-v1.0.0-rc.53](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-arm64-v1.0.0-rc.53) | 132.7 MiB | `other` |
+| [new-api-macos-v1.0.0-rc.53](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-macos-v1.0.0-rc.53) | 161.7 MiB | `native/darwin/x64` |
+| [new-api-v1.0.0-rc.53](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-v1.0.0-rc.53) | 137.4 MiB | `other` |
+| [new-api-v1.0.0-rc.53.exe](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-v1.0.0-rc.53.exe) | 139.2 MiB | `other` |
+| [THIRD-PARTY-LICENSES.md](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/THIRD-PARTY-LICENSES.md) | 52.9 KiB | `other` |
 
 ## 改进这些数据
 
@@ -77,4 +77,4 @@ new-api 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T09:38:54Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:39:27Z._
