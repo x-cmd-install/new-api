@@ -14,15 +14,15 @@ x install new-api
 
 ## Code insight
 
-Total: **657,880** lines of code across **2771** files in the top 5 languages.
+Total: **659,666** lines of code across **2783** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 295,679 | 15,706 | 26,755 | 1181 |
-| Tsx | 205,706 | 20,557 | 13,548 | 990 |
-| Json | 77,887 | 0 | 5 | 44 |
-| TypeScript | 65,267 | 15,367 | 6,420 | 532 |
-| JavaScript | 11,197 | 830 | 507 | 24 |
+| Go | 299,764 | 15,884 | 27,036 | 1183 |
+| Tsx | 207,514 | 20,809 | 13,578 | 1004 |
+| Json | 74,221 | 0 | 5 | 42 |
+| TypeScript | 65,352 | 15,380 | 6,420 | 533 |
+| JavaScript | 10,706 | 779 | 417 | 21 |
 
 ## Source
 
@@ -32,41 +32,43 @@ Total: **657,880** lines of code across **2771** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.0.0-rc.53` (2026-12-17)
-- **Last commit**: 2026-12-30
-- **Assets in release**: 8
+- **Latest**: `v1.0.0` (2026-12-31)
+- **Last commit**: 2026-12-31
+- **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 54,470 · **Forks**: 13,336 · **Open issues**: 4,189 · **Contributors**: 375
+- **Stars**: 54,503 · **Forks**: 13,346 · **Open issues**: 4,195 · **Contributors**: 379
 
 ## Totals (cumulative)
 
-- **Releases**: 540 · **Merged PRs**: 1658 · **Open PRs**: 630 · **Closed issues**: 3495 · **Open issues**: 694 · **Commits**: 6883
+- **Releases**: 541 · **Merged PRs**: 1672 · **Open PRs**: 636 · **Closed issues**: 3498 · **Open issues**: 697 · **Commits**: 6900
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 85 | 116 | 43 | 89 | 128 |
-| last60d | 2026-11-01 | 6 | 164 | 195 | 130 | 144 | 216 |
-| 90d | 2026-10-02 | 12 | 263 | 260 | 292 | 237 | 408 |
-| last180d | 2026-07-04 | 38 | 470 | 461 | 933 | 424 | 811 |
-| 360d | 2026-01-05 | 100 | 908 | 630 | 2071 | 676 | 1680 |
-| last720d | 2025-01-10 | 100 | 1490 | 630 | 3016 | 692 | 4868 |
+| 30d | 2026-12-02 | 2 | 95 | 119 | 41 | 92 | 145 |
+| last60d | 2026-11-02 | 7 | 176 | 200 | 130 | 146 | 233 |
+| 90d | 2026-10-03 | 13 | 275 | 266 | 292 | 240 | 425 |
+| last180d | 2026-07-05 | 39 | 483 | 466 | 932 | 427 | 828 |
+| 360d | 2026-01-06 | 100 | 921 | 636 | 2072 | 679 | 1697 |
+| last720d | 2025-01-11 | 100 | 1504 | 636 | 3018 | 695 | 4885 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums-linux.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/checksums-linux.txt) | 180 B | `other` |
-| [checksums-macos.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/checksums-macos.txt) | 93 B | `native/darwin/x64` |
-| [checksums-windows.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/checksums-windows.txt) | 91 B | `native/win/x64` |
-| [new-api-arm64-v1.0.0-rc.53](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-arm64-v1.0.0-rc.53) | 132.7 MiB | `other` |
-| [new-api-macos-v1.0.0-rc.53](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-macos-v1.0.0-rc.53) | 161.7 MiB | `native/darwin/x64` |
-| [new-api-v1.0.0-rc.53](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-v1.0.0-rc.53) | 137.4 MiB | `other` |
-| [new-api-v1.0.0-rc.53.exe](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/new-api-v1.0.0-rc.53.exe) | 139.2 MiB | `other` |
-| [THIRD-PARTY-LICENSES.md](https://github.com/QuantumNous/new-api/releases/download/v1.0.0-rc.53/THIRD-PARTY-LICENSES.md) | 52.9 KiB | `other` |
+| [checksums-linux.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/checksums-linux.txt) | 168 B | `other` |
+| [checksums-macos.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/checksums-macos.txt) | 87 B | `native/darwin/x64` |
+| [checksums-windows.txt](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/checksums-windows.txt) | 85 B | `native/win/x64` |
+| [New-API-App.1.0.0.exe](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/New-API-App.1.0.0.exe) | 129.9 MiB | `other` |
+| [New-API-App.Setup.1.0.0.exe](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/New-API-App.Setup.1.0.0.exe) | 130.2 MiB | `other` |
+| [new-api-arm64-v1.0.0](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/new-api-arm64-v1.0.0) | 133.4 MiB | `other` |
+| [new-api-macos-v1.0.0](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/new-api-macos-v1.0.0) | 162.6 MiB | `native/darwin/x64` |
+| [new-api-v1.0.0](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/new-api-v1.0.0) | 138.0 MiB | `other` |
+| [new-api-v1.0.0.exe](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/new-api-v1.0.0.exe) | 140.0 MiB | `other` |
+| [THIRD-PARTY-LICENSES.md](https://github.com/QuantumNous/new-api/releases/download/v1.0.0/THIRD-PARTY-LICENSES.md) | 53.1 KiB | `other` |
 
 ## Improve this data
 
@@ -77,4 +79,4 @@ Install metadata for new-api lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:55:14Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:18:21Z._
